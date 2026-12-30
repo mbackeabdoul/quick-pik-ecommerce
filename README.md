@@ -15,8 +15,8 @@ Intégration complète d'une boutique e-commerce responsive réalisée avec **HT
 ## Aperçu local
 
 ```bash
-git clone https://github.com/mbackeabdoul/Validation-Bootstrap.git
-cd Validation-Bootstrap
+git clone https://github.com/mbackeabdoul/quick-pik-ecommerce.git
+cd quick-pik-ecommerce
 # Ouvrir index.html dans votre navigateur
 ```
 
